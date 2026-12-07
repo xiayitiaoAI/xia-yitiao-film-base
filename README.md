@@ -13,6 +13,7 @@
 - `skills/seedance-2-0-prompts-en.md`: English Seedance 2.0 video-prompt Skill
 - `skills/seedance-2-5-prompts-en.md`: English Seedance 2.5 video-prompt Skill
 - `skills/ecommerce-visual-production.md`：电商商品图片、详情页与视频生产 Skill
+- [AI 文戏禁用提示词](skills/ai-dialogue-prompt-guard/SKILL.md)：写实表演避坑清单、改写方法和 A/B 验证流程
 - `resources.md`：相关 Skill 和外部资料链接
 
 这套内容来自实际制作，会继续更新。
