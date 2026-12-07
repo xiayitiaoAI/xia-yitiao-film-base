@@ -13,7 +13,7 @@
 - `skills/seedance-2-0-prompts-en.md`: English Seedance 2.0 video-prompt Skill
 - `skills/seedance-2-5-prompts-en.md`: English Seedance 2.5 video-prompt Skill
 - `skills/ecommerce-visual-production.md`：电商商品图片、详情页与视频生产 Skill
-- [AI 文戏禁用提示词](skills/ai-dialogue-prompt-guard/SKILL.md)：写实表演避坑清单、改写方法和 A/B 验证流程
+- [AI 文戏提示词过滤器](skills/ai-dialogue-prompt-guard/SKILL.md)：生成前逐镜校验字面偏差，通过、局部修正或单独标记复核
 - `resources.md`：相关 Skill 和外部资料链接
 
 这套内容来自实际制作，会继续更新。
@@ -24,7 +24,8 @@
 2. 先整理人物、场景、道具等资产清单。
 3. 确认清单后，生成图片资产。
 4. 根据剧本和资产，拆出视频提示词。
-5. 在即梦中生成视频，再用剪映拼接检查。
+5. 用 AI 文戏提示词过滤器过一遍写实镜头，通过或修正后送生成；待复核的镜头单独看。
+6. 在即梦中生成视频，再用剪映拼接检查。
 
 ## 工具
 
